@@ -1,0 +1,33 @@
+{
+  "fresh_zip_members_verified": 79,
+  "zip_test": "passed",
+  "fresh_environment": "Python 3.11.18, dependencies installed offline from cache, Linux x86_64",
+  "server_launch": "python scripts/start.py --port <available-loopback-port>",
+  "startup_seconds": 9.27589404399987,
+  "health": {
+    "app_version": "0.1.0",
+    "dataset_ready": true,
+    "model_ready": true,
+    "model_version": "ag-v1-95b2f2b9ee73",
+    "model_error": null,
+    "mode": "local_research_prototype"
+  },
+  "frontend_html_status": 200,
+  "frontend_assets_verified": 2,
+  "scoped_roster_count": 25,
+  "counts": {
+    "ALERT": 0,
+    "WATCH": 16,
+    "INSUFFICIENT_DATA": 5,
+    "MODEL_UNAVAILABLE": 0,
+    "ROUTINE": 4
+  },
+  "prediction_with_shap_http_latency_ms": {
+    "n": 12,
+    "p50": 11.392303500088019,
+    "p95": 16.18062700003975,
+    "method": "12 serial HTTP requests to one real eligible athlete after startup; local smoke measurement, not a performance guarantee"
+  },
+  "browser_ui_verified": false,
+  "model_download_or_training_on_startup": false
+}

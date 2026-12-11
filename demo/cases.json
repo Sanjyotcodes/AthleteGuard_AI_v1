@@ -1,0 +1,44 @@
+{
+  "purpose": "Illustrative recorded cases, not aggregate accuracy evidence",
+  "true_strict_alert": {
+    "available": false,
+    "reason": "No case in locked held-out predictions"
+  },
+  "false_strict_alert": {
+    "available": false,
+    "reason": "No case in locked held-out predictions"
+  },
+  "watch_then_decline": {
+    "athlete_id": "TeamA-74afe68c-f348-414c-9754-6d6f9df12587",
+    "as_of": "2021-01-15T00:00:00",
+    "cohort": "TeamA 2021",
+    "probability": 0.3728224467304565,
+    "status": "WATCH",
+    "label": 1.0
+  },
+  "routine_then_decline": {
+    "athlete_id": "TeamA-5cd7a61b-88b2-46d2-94f8-5a0d4f682d93",
+    "as_of": "2021-01-16T00:00:00",
+    "cohort": "TeamA 2021",
+    "probability": 0.32546076706175525,
+    "status": "ROUTINE",
+    "label": 1.0
+  },
+  "routine_without_decline": {
+    "athlete_id": "TeamA-5cd7a61b-88b2-46d2-94f8-5a0d4f682d93",
+    "as_of": "2021-01-15T00:00:00",
+    "cohort": "TeamA 2021",
+    "probability": 0.33674742675475083,
+    "status": "ROUTINE",
+    "label": 0.0
+  },
+  "unknown_outcome": {
+    "athlete_id": "TeamA-b58af410-da77-479e-b93c-e03617b9f36d",
+    "as_of": "2021-01-19T00:00:00",
+    "cohort": "TeamA 2021",
+    "probability": 0.360808461270493,
+    "status": "WATCH",
+    "label": null
+  },
+  "insufficient_data": "At TeamA / 2021-08-15 select Insufficient data filter. Or select any athlete with a cutoff before recorded history."
+}

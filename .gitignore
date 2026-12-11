@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/raw/*
+data/processed/*
+models/trained/*
+*.sqlite*
+frontend/dist/
+*.tsbuildinfo
+frontend/test-results/
+demo/playwright-report/
+research/results/held_out_predictions.json
+PACKAGE_MANIFEST.json

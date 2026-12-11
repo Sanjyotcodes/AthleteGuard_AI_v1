@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "athletes": 50,
+    "wellness_reports": 17008,
+    "readiness_observations": 16997,
+    "training_sessions": 16265,
+    "injury_reports": 162,
+    "athlete_calendar_days": 23518
+  },
+  "field_observations": {
+    "readiness": 16997,
+    "fatigue": 16992,
+    "sleep_quality": 16994,
+    "sleep_duration": 16981,
+    "soreness": 16999,
+    "stress": 16997,
+    "mood": 16999
+  },
+  "missing_fraction": {
+    "readiness": 0.0006467544684854187,
+    "fatigue": 0.0009407337723424271,
+    "sleep_quality": 0.0008231420507996237,
+    "sleep_duration": 0.0015874882408278457,
+    "soreness": 0.0005291627469426152,
+    "stress": 0.0006467544684854187,
+    "mood": 0.0005291627469426152
+  },
+  "session_identical_value_rows": 76,
+  "injury_identical_rows": 6,
+  "srpe_mismatch": 0,
+  "cohorts": [
+    {
+      "team_id": "TeamA",
+      "season": 2020,
+      "rows": 5912,
+      "athletes": 23,
+      "readiness_observations": 4328
+    },
+    {
+      "team_id": "TeamA",
+      "season": 2021,
+      "rows": 8610,
+      "athletes": 27,
+      "readiness_observations": 6694
+    },
+    {
+      "team_id": "TeamB",
+      "season": 2020,
+      "rows": 3584,
+      "athletes": 15,
+      "readiness_observations": 2749
+    },
+    {
+      "team_id": "TeamB",
+      "season": 2021,
+      "rows": 5412,
+      "athletes": 23,
+      "readiness_observations": 3226
+    }
+  ],
+  "membership": "Inferred independently per athlete/year from first to last observed wellness/session. No cross-year history.",
+  "duplicates": "Retain session occurrences: no session ID/time exists to distinguish genuine equal sessions. Injury duplicates retained as reports, never events. Wellness unique athlete-day cells.",
+  "raw_ranges": {
+    "readiness": [
+      1.0,
+      10.0
+    ],
+    "fatigue": [
+      1.0,
+      5.0
+    ],
+    "sleep_quality": [
+      1.0,
+      5.0
+    ],
+    "sleep_duration": [
+      1.0,
+      12.0
+    ],
+    "soreness": [
+      1.0,
+      5.0
+    ],
+    "stress": [
+      1.0,
+      5.0
+    ],
+    "mood": [
+      1.0,
+      5.0
+    ]
+  }
+}

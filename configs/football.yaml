@@ -1,0 +1,10 @@
+protocol_version: readiness-v1
+seed: 42
+baseline_days: 28
+minimum_baseline_observations: 14
+minimum_wellness_7d: 5
+maximum_report_age_days: 2
+horizon_days: 3
+nominal_coverage: 0.90
+purge_days: 7
+injury_model_enabled: false
